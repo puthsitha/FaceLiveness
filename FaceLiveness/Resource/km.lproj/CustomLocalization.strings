@@ -1,0 +1,37 @@
+//
+//  CustomLocalization.strings
+//  FaceLiveness
+//
+//  Created by Puthsitha's HTB Mac Pro on 25/09/2025.
+//
+
+"faceLivenessCameraLayoutPreparingService" = "កំពុងរៀបចំដំណើរការ...";
+"faceLivenessShowOnlyOneFace" = "ត្រូវប្រាកដថាមានមុខតែមួយនៅលើអេក្រង់";
+"hint.TurnDown" = "ដាក់ក្បាលចុះក្រោមបន្តិចហើយមើលទៅត្រង់";
+"hint.TurnLeft" = "ដាក់ក្បាលទៅឆ្វេងបន្តិចហើយមើលត្រង់";
+"hint.TurnRight" = "ដាក់ក្បាលទៅស្តាំបន្តិចហើយមើលត្រង់";
+"hint.TurnUp" = "ដាក់ក្បាលទៅលើបន្តិចហើយមើលត្រង់";
+"hint.addIllumination" = "បន្ថែមការបំភ្លឺ";
+"hint.fit2" = "ដាក់មុខឲ្យចំកណ្តាល";
+"hint.lookStraight" = "មើលទៅមុខឲ្យត្រង់";
+"hint.moveAway" = "ទៅឆ្ងាយតិច";
+"hint.moveCloser" = "មកជិតតិច";
+"hint.removeOcclusion" = "យកវត្ថុដែលគ្របមុខរបស់អ្នកចេញ";
+"hint.stayStill" = "សង្កត់ឱ្យជាប់";
+"hint.turnHead" = "បង្វែរក្បាលរបស់អ្នកបន្តិច";
+"livenessGuide.button" = "ចាប់ផ្តើម";
+"livenessGuide.head" = "ដល់ម៉ោង Selfie!";
+"livenessProcessing.title.processing" = "ដំណើរការ...";
+"livenessRetry.action.retry" = "ព្យាយាមម្តងទៀត";
+"livenessRetry.text.environment" = "ពន្លឺ​ជុំវិញ​មិន​ភ្លឺ​ពេក ឬ​ងងឹត​ពេក ហើយ​មិន​មាន​ស្រមោល ឬ​ពន្លឺ​ចាំង​លើ​មុខ​របស់​អ្នក។";
+"livenessRetry.text.guidelines" = "ប៉ុន្តែសូមអនុវត្តតាមការណែនាំទាំងនេះ៖";
+"livenessRetry.text.subject" = "ទឹកមុខអព្យាក្រឹត (មិនញញឹម បើកភ្នែក និងបិទមាត់) គ្មានរបាំង វ៉ែនតា ឬពាក់មួក";
+"livenessRetry.title.tryAgain" = "តោះសាកល្បងវាម្តងទៀត";
+"livenssStart.promptText.cameraLevel" = "កាមេរ៉ានៅកម្រិតភ្នែក។";
+"livenssStart.promptText.getReady" = "ត្រៀមខ្លួន";
+"livenssStart.promptText.illumination" = "ការបំភ្លឺល្អ";
+"livenssStart.promptText.noAccessories" = "គ្មាន​គ្រឿង​បន្ថែម៖ វ៉ែនតា ម៉ាស មួក។ល។";
+"noCameraPermission.action.ok" = "យល់ព្រម";
+"noCameraPermission.action.settings" = "ការកំណត់";
+"noCameraPermission.text.changeSettings" = "កម្មវិធីមិនមានការអនុញ្ញាតឱ្យប្រើកាមេរ៉ាទេ សូមផ្លាស់ប្តូរការកំណត់ឯកជនភាព";
+"noCameraPermission.title.unavailable" = "កាមេរ៉ាមិនអាចប្រើបានទេ!";
